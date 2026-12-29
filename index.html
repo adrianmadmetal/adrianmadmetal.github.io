@@ -123,7 +123,7 @@ figcaption{position:absolute;left:0;bottom:0;background:rgba(14,14,14,.86);paddi
 
 
 /* redes */
-.social{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.social{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:8px}
 .soc{display:flex;flex-direction:column;gap:14px;background:var(--card);padding:30px 28px;border-top:4px solid var(--accent);color:var(--text);transition:transform .15s,background .15s}
 .soc:hover{transform:translateY(-3px);background:#222;color:var(--text)}
 .soc img{width:44px;height:44px}
@@ -134,10 +134,14 @@ figcaption{position:absolute;left:0;bottom:0;background:rgba(14,14,14,.86);paddi
 .soc .go{margin-top:auto;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:15px;color:var(--accent)}
 .icons a img{transition:opacity .15s}.icons a:hover img{opacity:.7}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-soc{display:flex;gap:10px}
+.foot-soc a{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:4px;transition:border-color .2s,background .2s}
+.foot-soc a:hover{border-color:var(--accent);background:rgba(255,122,26,.12)}
+.foot-soc img{width:20px;height:20px;object-fit:contain}
 
 @media (max-width:900px){
-  .social{grid-template-columns:1fr}
+  .social{grid-template-columns:repeat(2,minmax(0,1fr))}
   nav ul{display:none}
   .two{grid-template-columns:1fr;gap:40px}
   .cards{grid-template-columns:1fr 1fr}
@@ -184,7 +188,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <p class="big stencil acc" style="margin:0">+700K</p>
         <p class="lbl">seguidores en total</p>
         <div class="icons">
-          <img src="icon-youtube.png" alt="YouTube"><a href="https://www.instagram.com/adrianmadmetal/" target="_blank" rel="noopener"><img src="icon-instagram.png" alt="Instagram"></a><a href="https://www.facebook.com/profile.php?id=61558287390430" target="_blank" rel="noopener"><img src="icon-facebook.png" alt="Facebook"></a><a href="https://www.tiktok.com/@adrianmadmetal" target="_blank" rel="noopener"><img src="icon-tiktok.png" alt="TikTok"></a><img src="icon-linkedin.png" alt="LinkedIn">
+          <a href="https://www.youtube.com/@adrianmadmetal" target="_blank" rel="noopener"><img src="icon-youtube.png" alt="YouTube"></a><a href="https://www.instagram.com/adrianmadmetal/" target="_blank" rel="noopener"><img src="icon-instagram.png" alt="Instagram"></a><a href="https://www.facebook.com/profile.php?id=61558287390430" target="_blank" rel="noopener"><img src="icon-facebook.png" alt="Facebook"></a><a href="https://www.tiktok.com/@adrianmadmetal" target="_blank" rel="noopener"><img src="icon-tiktok.png" alt="TikTok"></a><a href="https://www.linkedin.com/in/adri%C3%A1n-madmetal-727431333" target="_blank" rel="noopener"><img src="icon-linkedin.png" alt="LinkedIn"></a>
         </div>
       </div>
       <div>
@@ -283,7 +287,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="social">
       <a class="soc" href="https://www.tiktok.com/@adrianmadmetal" target="_blank" rel="noopener"><img src="icon-tiktok.png" alt=""><span class="net-name">TikTok</span><span class="handle">@adrianmadmetal</span><span class="count stencil">177K<small>seguidores</small></span><span class="go">Ver perfil →</span></a>
       <a class="soc" href="https://www.instagram.com/adrianmadmetal/" target="_blank" rel="noopener"><img src="icon-instagram.png" alt=""><span class="net-name">Instagram</span><span class="handle">@adrianmadmetal</span><span class="count stencil">116K<small>seguidores</small></span><span class="go">Ver perfil →</span></a>
+      <a class="soc" href="https://www.youtube.com/@adrianmadmetal" target="_blank" rel="noopener"><img src="icon-youtube.png" alt=""><span class="net-name">YouTube</span><span class="handle">@adrianmadmetal</span><span class="count stencil">110K<small>suscriptores</small></span><span class="go">Ver canal →</span></a>
       <a class="soc" href="https://www.facebook.com/profile.php?id=61558287390430" target="_blank" rel="noopener"><img src="icon-facebook.png" alt=""><span class="net-name">Facebook</span><span class="handle">Adrián MADMETAL</span><span class="count stencil">247K<small>seguidores</small></span><span class="go">Ver perfil →</span></a>
+      <a class="soc" href="https://www.linkedin.com/in/adri%C3%A1n-madmetal-727431333" target="_blank" rel="noopener"><img src="icon-linkedin.png" alt=""><span class="net-name">LinkedIn</span><span class="handle">Adrián MADMETAL</span><span class="count stencil">PRO<small>perfil profesional</small></span><span class="go">Conectar →</span></a>
     </div>
   </div>
 </section>
@@ -340,7 +346,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer>
   <div class="wrap">
     <span>© 2026 Adrián MADMETAL · España</span>
-    <span><a href="https://www.instagram.com/adrianmadmetal/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61558287390430" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@adrianmadmetal" target="_blank" rel="noopener">TikTok</a></span>
+    <span class="foot-soc"><a href="https://www.youtube.com/@adrianmadmetal" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><img src="icon-youtube.png" alt="YouTube"></a><a href="https://www.instagram.com/adrianmadmetal/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><img src="icon-instagram.png" alt="Instagram"></a><a href="https://www.facebook.com/profile.php?id=61558287390430" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><img src="icon-facebook.png" alt="Facebook"></a><a href="https://www.tiktok.com/@adrianmadmetal" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><img src="icon-tiktok.png" alt="TikTok"></a><a href="https://www.linkedin.com/in/adri%C3%A1n-madmetal-727431333" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><img src="icon-linkedin.png" alt="LinkedIn"></a></span>
   </div>
 </footer>
 
